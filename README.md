@@ -109,6 +109,6 @@ python src/cdhit_train_test.py --binary cd-hit-2d
 Extract this ZIP and upload the contents of this folder to retain browsable source/data paths.
 Uploading the ZIP itself does not unpack it into a repository.
 Each included file is below GitHub’s browser upload size limit; use Git for convenient bulk upload.
-No project licence is assigned by this snapshot; retain/choose appropriate licensing and data-source attribution when publishing.
+The project software is licensed under the [MIT License](LICENSE). Third-party data and dependencies retain their respective terms and attribution requirements.
 
 `MANIFEST.json` lists file sizes and SHA-256 checksums for this snapshot.

@@ -9,13 +9,18 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1003,
-      "sha256": "d4482a3ff09b04a4985c85cb0d72923bb6ecb3da1c37006739262fbc307e63f8"
+      "bytes": 1016,
+      "sha256": "4b9b67fba704989ea5ea6f2bdf1485b5fc3ef9455f09df5d628582eee17e5d78"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1118,
+      "sha256": "c38616b87b9c72db553095dc653eb0ca3808560a33cfe8df81f244b1d44480e2"
     },
     {
       "path": "README.md",
-      "bytes": 5153,
-      "sha256": "0842ee4f04802085c0d2835e9e16eda333d2dc0d939f8c7db4df105f6bf2db92"
+      "bytes": 5184,
+      "sha256": "e9be1da2027611f22d45cdd7bc6103f43bd2637440708c51c6d95cb20c2b94f9"
     },
     {
       "path": "data/processed/ecoli/X_test.csv",
