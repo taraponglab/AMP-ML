@@ -104,9 +104,6 @@ CD-HIT is an external executable, not a pip package. Install CD-HIT, then run:
 python src/cdhit_train_test.py --binary cd-hit-2d
 ```
 
-Table S5 included here reports no detected match as “unmatched”, not proof of statistical independence.
-The custom split algorithm is not CD-HIT and does not guarantee all cross-split pairs are below its clustering threshold.
-
 ## Upload to GitHub
 
 Extract this ZIP and upload the contents of this folder to retain browsable source/data paths.
