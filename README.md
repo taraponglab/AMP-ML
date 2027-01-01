@@ -2,7 +2,7 @@
 
 **Sievlong Roeub¹, Sakawrat Kanthawong¹, Tarapong Srisongkram²**
 
-¹ Division of Microbiology, Faculty of Medicine, Khon Kaen University, Khon Kaen 40002, Thailand  
+¹ Division of Microbiology, Faculty of Medicine, Khon Kaen University, Khon Kaen 40002, Thailand
 ² Division of Pharmaceutical Chemistry, Faculty of Pharmaceutical Sciences, Khon Kaen University, Khon Kaen 40002, Thailand
 
 **Correspondence:** Tarapong Srisongkram — [tarasri@kku.ac.th](mailto:tarasri@kku.ac.th)
@@ -73,9 +73,7 @@ The first script uses the first 20 residues of each inactive template, substitut
 Filters: length <=22, charge +2 to +9, pI >9, helix-associated residue fraction >=0.30, proline count <=1.
 Hydrophobicity percentage and all-three probability >0.5 are not search filters in this script.
 Candidates are ranked by mean RF probability after physicochemical filtering.
-The second script writes only the SST-01-rule Top 5 table, including original/modified probabilities for KP, EC and PS. Full-precision values are retained separately from the two-decimal display tables.
-`design_peptides.py` is included as a dependency and separate alternative generator; its rules do not reproduce SST-01 and its results must not be described as the same search.
-The retrospective rerun does not establish how the original experimental shortlist was selected.
+The second script writes only the SST-01-rule Top 5 table, including original/modified probabilities for KP, EC and PS.
 
 ## SHAP
 
