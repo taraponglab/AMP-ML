@@ -1,0 +1,376 @@
+{
+  "created_utc": "2027-01-01T12:59:00.478313+00:00",
+  "python": "3.11",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 66,
+      "sha256": "5e73b95879450594e848ed8a931b6132f16fef9e644356ec8f05af82f1d84a08"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1003,
+      "sha256": "d4482a3ff09b04a4985c85cb0d72923bb6ecb3da1c37006739262fbc307e63f8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5743,
+      "sha256": "55c152f90469aff28959df6abfcbf5979ada1bf522e0528d8da40f12097aa0b5"
+    },
+    {
+      "path": "data/processed/ecoli/X_test.csv",
+      "bytes": 26006,
+      "sha256": "8f1b4ffc0d846f930cba98a5d80e4e1319e23561266548ccfcb9de96573d6ed7"
+    },
+    {
+      "path": "data/processed/ecoli/X_train.csv",
+      "bytes": 103390,
+      "sha256": "c2e1c0e453e35f4123624ac0b34f19930093a80e55ebb944dbb70972431998c3"
+    },
+    {
+      "path": "data/processed/ecoli/split_assignment.csv",
+      "bytes": 18102,
+      "sha256": "ae753be6662150399d158db58a51a0ec1e03ca13017deca792197b931805b3bd"
+    },
+    {
+      "path": "data/processed/ecoli/y_test.csv",
+      "bytes": 193,
+      "sha256": "f2dcaab234c3458315d287e384a88769dd1a31966ea916231a7d6d060101befb"
+    },
+    {
+      "path": "data/processed/ecoli/y_train.csv",
+      "bytes": 747,
+      "sha256": "3c8e2aa24c1adb73ec4e9e29b6f2199ae9cdad1c25163a4de5b08d9a4339a0b3"
+    },
+    {
+      "path": "data/processed/klebsiella/X_test.csv",
+      "bytes": 25569,
+      "sha256": "b9fe962e0d57c362eaeccd71a95e8e363d61f6803e972412ddbc313d342f7b3a"
+    },
+    {
+      "path": "data/processed/klebsiella/X_train.csv",
+      "bytes": 108779,
+      "sha256": "f43f1be5bc47059ffb13f30168bd65e664e4ee697a2ae5928a4530a05abfd053"
+    },
+    {
+      "path": "data/processed/klebsiella/split_assignment.csv",
+      "bytes": 18682,
+      "sha256": "37e18752da2df7aa5362475bfcff256da600fb406d6d22324274f9f6fab14400"
+    },
+    {
+      "path": "data/processed/klebsiella/y_test.csv",
+      "bytes": 199,
+      "sha256": "351e7eb84a14483940402ab00d673d5d60eff47ef714cb26eadf83becfc3896b"
+    },
+    {
+      "path": "data/processed/klebsiella/y_train.csv",
+      "bytes": 771,
+      "sha256": "b4be7473af191a00775105cbc53330354d292f8c26778352e2ad1e34a36131d1"
+    },
+    {
+      "path": "data/processed/pseudomonas/X_test.csv",
+      "bytes": 25612,
+      "sha256": "b36145aca1801391bed5ff7d1701fb39b6f7d337afac1bec720ac447ba6651a2"
+    },
+    {
+      "path": "data/processed/pseudomonas/X_train.csv",
+      "bytes": 102194,
+      "sha256": "fbd2cf515f225cb0d9aa015fedf1522d63597ff9b8aaa146e86144ca4e215606"
+    },
+    {
+      "path": "data/processed/pseudomonas/split_assignment.csv",
+      "bytes": 17647,
+      "sha256": "02d267fd0d4f7068c603b150aa22036b05a12a93fe1e39d852b67499d323e703"
+    },
+    {
+      "path": "data/processed/pseudomonas/y_test.csv",
+      "bytes": 191,
+      "sha256": "a89218a5d122e44d376cea996f15cdc0ed0ff494a335da1706e2e0b1ac5c5bed"
+    },
+    {
+      "path": "data/processed/pseudomonas/y_train.csv",
+      "bytes": 741,
+      "sha256": "65e89eb088991d81d188df38fdea1d2cf2db7f4d76331b606a0e7a365142ee75"
+    },
+    {
+      "path": "data/raw/ecoli/raw_sequences.csv",
+      "bytes": 13690,
+      "sha256": "ce29f825e4bc27f491833c6ad137e769b1ade43215de6acc15cbd9f3d06a2f07"
+    },
+    {
+      "path": "data/raw/klebsiella/raw_sequences.csv",
+      "bytes": 14126,
+      "sha256": "c03329ec84a32723692f9d65a433979fdd0918a1f33a83633945e03e8806f236"
+    },
+    {
+      "path": "data/raw/pseudomonas/raw_sequences.csv",
+      "bytes": 13279,
+      "sha256": "43600b0d9026c1fa2d124a2f03cc279942b4e19910522052b7e099e8e7e75127"
+    },
+    {
+      "path": "figures/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/ecoli/adaboost.joblib",
+      "bytes": 129908,
+      "sha256": "d7a4809df1bf7c87f97060093d5a8dae22bfbe48d9080231776678bbc7d816a4"
+    },
+    {
+      "path": "models/ecoli/gradient_boosting.joblib",
+      "bytes": 254284,
+      "sha256": "61209f111325a0e6bceb4648ecb7eca9f9649aad7dd27d688e011e8a9eef5a11"
+    },
+    {
+      "path": "models/ecoli/random_forest.joblib",
+      "bytes": 362425,
+      "sha256": "c9079ac66a21c611480699478208216cb7a3977699e962a085e73f0c64d4e5ee"
+    },
+    {
+      "path": "models/ecoli/svm.joblib",
+      "bytes": 37597,
+      "sha256": "4dda26cff6a1a2af543547bdd2a6b6904dab89f206c1b6d7490cdbad176102a4"
+    },
+    {
+      "path": "models/ecoli/xgboost.joblib",
+      "bytes": 93912,
+      "sha256": "a6c6600a664b6fbbd5fb64b087726a8914a8bb090783a7b707d0916d6e28a62c"
+    },
+    {
+      "path": "models/klebsiella/adaboost.joblib",
+      "bytes": 129908,
+      "sha256": "cbda62e17dc87a3bc17b2d5e1ba88a3aa54b045c9d8f290838dea7d6bd794017"
+    },
+    {
+      "path": "models/klebsiella/gradient_boosting.joblib",
+      "bytes": 130700,
+      "sha256": "de3fe8bd326e4d1d662f4cf07d64ebef5e9be9043100b406ca1749ef94b49e41"
+    },
+    {
+      "path": "models/klebsiella/random_forest.joblib",
+      "bytes": 975545,
+      "sha256": "5189f26f9493644cc563b6674109dd3267f73f6b42477f04141ca43e5c2ba7a6"
+    },
+    {
+      "path": "models/klebsiella/svm.joblib",
+      "bytes": 35453,
+      "sha256": "466eec027518d34c4dc02baeaa50f64ac341592b8dcede42b40fd6580e158764"
+    },
+    {
+      "path": "models/klebsiella/xgboost.joblib",
+      "bytes": 99217,
+      "sha256": "c29b2b43fc46ac9f9b4b256789c0f2679f0124c5731c2f9c087e902e63a53114"
+    },
+    {
+      "path": "models/pseudomonas/adaboost.joblib",
+      "bytes": 129908,
+      "sha256": "22fbb931897eb8d9c6d7c2d639ac6c23a8af948b7722c4f2503d38d1f792577b"
+    },
+    {
+      "path": "models/pseudomonas/gradient_boosting.joblib",
+      "bytes": 260764,
+      "sha256": "9f7a45790a4ff9e0dd568c56c3012f288a4fc2aeba94fa47dc87f334f7e2e778"
+    },
+    {
+      "path": "models/pseudomonas/random_forest.joblib",
+      "bytes": 1813305,
+      "sha256": "d4dd8c2c481fb57eb79e016c2b927568b14cfaa7c676b75385decb6c882fda4f"
+    },
+    {
+      "path": "models/pseudomonas/svm.joblib",
+      "bytes": 30365,
+      "sha256": "cc00ebc06ed3fa3d15bb2f88ae9b17a7e3411fc29c1558cf0296a51fdcd1bc5a"
+    },
+    {
+      "path": "models/pseudomonas/xgboost.joblib",
+      "bytes": 91595,
+      "sha256": "549e108ff3c59ef1c10bd3ea0f2e1df17181612b0a18f2d249272b1415e84189"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 265,
+      "sha256": "67f8f4351d0ab88f52b1078fb9b5d2d9c1fae88e1f0998a440237b54be5a1df4"
+    },
+    {
+      "path": "results/all_model_results.csv",
+      "bytes": 3219,
+      "sha256": "e8d9efb7471d0add028fa9f30cc645ef7076154e3ccb45125b717588fd3d9689"
+    },
+    {
+      "path": "results/cdhit_2d/TableS5_cdhit_2d.csv",
+      "bytes": 586,
+      "sha256": "7102db071db83fe15063ae952e7ae474f0ce2727799f9b1c398833fa8db4c832"
+    },
+    {
+      "path": "results/cdhit_2d/TableS5_cdhit_2d.md",
+      "bytes": 318,
+      "sha256": "42b016f5ab3c1e90886723cf09cc9320ef3fff2eb35e5f11aee157be103257a9"
+    },
+    {
+      "path": "results/cdhit_2d/TableS5_cdhit_2d.tex",
+      "bytes": 560,
+      "sha256": "44abdd1b795d79c5c72b2c5be737122dfa90fc0110ba2c4ffab2d9cc7f54d966"
+    },
+    {
+      "path": "results/design_candidates_sst01_rules.csv",
+      "bytes": 38765,
+      "sha256": "26d142171b44c16ebfbf30cd36dde885555b96608e057517790c774ca00e6a54"
+    },
+    {
+      "path": "results/ecoli_rf_shap_importance.csv",
+      "bytes": 857,
+      "sha256": "f6dbc1c42cc65936c527163bc1a19074c34b76adeb9a869cac13dfa3c1c79781"
+    },
+    {
+      "path": "results/figure4_descriptor_stats.csv",
+      "bytes": 2676,
+      "sha256": "1fd0bef80e9bdddddcc16ed78f86f5e2216d4fce9bdf0c078a5729aedbcde72f"
+    },
+    {
+      "path": "results/klebsiella_rf_shap_importance.csv",
+      "bytes": 850,
+      "sha256": "70e12b4c06b20fd60fe5a3e6fdbc794ca0ae78700b168515776525f8726365c5"
+    },
+    {
+      "path": "results/pseudomonas_rf_shap_importance.csv",
+      "bytes": 854,
+      "sha256": "ef4122eb5e31e1ea283a5f7418a303feb703d3c9f5cb24c2a6686cca9b8ed0ef"
+    },
+    {
+      "path": "results/top5_design_comparison/sst01_rules_top5_full.csv",
+      "bytes": 1181,
+      "sha256": "5b72cc428395fdc269f9c6986f849b07a34ed549ffb8d77ddd70973ddb9f207c"
+    },
+    {
+      "path": "results/top5_design_comparison/sst01_rules_top5_table.csv",
+      "bytes": 684,
+      "sha256": "ea77ede02618f529f10681121564e90e8bf0a6663843919110917b764d3f62ae"
+    },
+    {
+      "path": "results/top5_design_comparison/sst01_rules_top5_table.md",
+      "bytes": 824,
+      "sha256": "f126ea5307204990dee17db045fc76570ae75cbf27f1ac5482dd6a9a061be594"
+    },
+    {
+      "path": "results/top5_design_comparison/sst01_rules_top5_table.tex",
+      "bytes": 843,
+      "sha256": "f27f28a0da7f41c876f998a4f9b072faa863eb4e0504add0e722640c11fd6bcb"
+    },
+    {
+      "path": "results/y_randomization_rf_with_mcc.csv",
+      "bytes": 3346,
+      "sha256": "7d2836e5653812ad6272961aa29a22ca91ae7d1185be07052d54e44eb159e1eb"
+    },
+    {
+      "path": "src/Thesis_In-Vitro_Data-Bank_EN_SL.V06.xlsx",
+      "bytes": 182889,
+      "sha256": "d478c2b458b13c6168c6192b2274fb5fcabecee36d38b051c8a137e17d510f11"
+    },
+    {
+      "path": "src/cdhit_train_test.py",
+      "bytes": 8547,
+      "sha256": "72fd118ffc2d8ee9ce056f5d09ba4f60ea5589fbb9834082bd380f00571fc0f7"
+    },
+    {
+      "path": "src/config.py",
+      "bytes": 727,
+      "sha256": "c99f2132c9dfc37f182d62b46bc04c93c0e3d7d54ef3695817c6f230cb14bcfe"
+    },
+    {
+      "path": "src/design_peptides.py",
+      "bytes": 3968,
+      "sha256": "2c7089d5163b174cd24334fcd6552f93d551fcc8a0f89a4acdf279a151c9c2a4"
+    },
+    {
+      "path": "src/design_rules_sst01.py",
+      "bytes": 2989,
+      "sha256": "261380b114eb58477f68e6084cddf2510510d23d8ccf8b43dccd37d1b41cc449"
+    },
+    {
+      "path": "src/evaluate_models.py",
+      "bytes": 1118,
+      "sha256": "424f4af2b1b09e19b43f4b47baf2e1bb75f959c408e64a63b67c180220f87d20"
+    },
+    {
+      "path": "src/features.py",
+      "bytes": 4019,
+      "sha256": "b9d37174c5139f3ca399d8bb278588b4e3a4e7edb34210cb941d0002a10da15a"
+    },
+    {
+      "path": "src/interpretability.py",
+      "bytes": 2769,
+      "sha256": "5eef128ad86d49ae2c76f15563a070314661cd7ffa5fe90dc227e089f4e04e1b"
+    },
+    {
+      "path": "src/make_split.py",
+      "bytes": 4096,
+      "sha256": "a40b6a1d58745ba8d87527daaa6393b7fe8e63c58f9e9d509b6d4a584346de00"
+    },
+    {
+      "path": "src/pipeline.py",
+      "bytes": 3320,
+      "sha256": "3627ccf55d3ac945b8bd2e97abb0a0108be3a1efe416e02ebf1277530d36e742"
+    },
+    {
+      "path": "src/plot_figure2.py",
+      "bytes": 3765,
+      "sha256": "4f43c453a07f07c2a723a5f594e7c678170d9af5c6137fb7e6e7af0511ad80f1"
+    },
+    {
+      "path": "src/plot_figure3.py",
+      "bytes": 14753,
+      "sha256": "285e439bb44e0db16f63cf2219a6367f371f955a869f02c1e8c28c797841ec74"
+    },
+    {
+      "path": "src/plot_figure4.py",
+      "bytes": 7822,
+      "sha256": "5270f92e5193ee040fd497dbb718373908a2285236faac684a6592c0e3914dd2"
+    },
+    {
+      "path": "src/plot_figure5.py",
+      "bytes": 6702,
+      "sha256": "dc3e2bb53da220902bc3ffdea83849ffc6a39a99474bc5c71a18f7ca7ecd4613"
+    },
+    {
+      "path": "src/plot_figure7_corrected_mtt.py",
+      "bytes": 17609,
+      "sha256": "e47004870a1d24690f2433963cf87ef12211e2d4d23162aac6e21d566b5e895d"
+    },
+    {
+      "path": "src/plot_figure7d_corrected_mtt.py",
+      "bytes": 5983,
+      "sha256": "ff25ee9ec54c0c5d5bbf4dc5147a0f74bb9f1dbbd21af2808c66ada931150bfe"
+    },
+    {
+      "path": "src/plot_figures.py",
+      "bytes": 4219,
+      "sha256": "536c315601dd79b2d541bbd31662cf09b39da6a5187776545ab674c9e92949a0"
+    },
+    {
+      "path": "src/plot_style.py",
+      "bytes": 2375,
+      "sha256": "919cf4aa07606a5dc38ba15800f580940507f28065f12b10fb195af42fb43d92"
+    },
+    {
+      "path": "src/prepare_data.py",
+      "bytes": 1004,
+      "sha256": "d5fd6708ade532d670e601d131e349783aac04bc020929e3a4165f78b8b2d183"
+    },
+    {
+      "path": "src/top5_design_comparison.py",
+      "bytes": 5533,
+      "sha256": "3d07d0f465e986f17dd6a9a346359e38780ebd9450bc822e1c660422626ab251"
+    },
+    {
+      "path": "src/train_models.py",
+      "bytes": 3023,
+      "sha256": "3fc51f679acf24b61ba978feae0bb044b3d8032f84b6341cc9bce4c84cfbaf08"
+    },
+    {
+      "path": "src/validation.py",
+      "bytes": 1091,
+      "sha256": "15be87d6326a20779ada7094525b8e2b7ba5490c759ea6ba5f6e55f82ec6484e"
+    }
+  ]
+}

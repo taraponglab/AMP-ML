@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated work and this repository."
+title: "Machine learning-informed redesign of an inactive peptide yields an antimicrobial peptide against multidrug-resistant Gram-negative bacteria"
+type: software
+url: "https://github.com/taraponglab/AMP-ML"
+authors:
+  - family-names: Roeub
+    given-names: Sievlong
+    affiliation: "Division of Microbiology, Faculty of Medicine, Khon Kaen University, Khon Kaen 40002, Thailand"
+  - family-names: Kanthawong
+    given-names: Sakawrat
+    affiliation: "Division of Microbiology, Faculty of Medicine, Khon Kaen University, Khon Kaen 40002, Thailand"
+  - family-names: Srisongkram
+    given-names: Tarapong
+    email: tarasri@kku.ac.th
+    affiliation: "Division of Pharmaceutical Chemistry, Faculty of Pharmaceutical Sciences, Khon Kaen University, Khon Kaen 40002, Thailand"
+keywords:
+  - Antimicrobial Peptides
+  - Machine Learning
+  - QSAR
+  - Drug Development
+  - Multidrug-Resistant

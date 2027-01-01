@@ -1,0 +1,34 @@
+pathogen,descriptor,inactive_median,active_median,mannwhitney_u,p_value
+klebsiella,Peptide length (aa),28.0,24.0,17164.5,0.008789112178816214
+klebsiella,Hydrophobic residues (count),10.0,11.0,21071.5,0.659667265373103
+klebsiella,Flexible residues (fraction),0.35714285714285715,0.4,26827.5,7.483308965627701e-07
+klebsiella,Isoelectric point (pI),7.921762275695801,10.699318122863769,36006.5,6.319329434383337e-34
+klebsiella,Molecular weight (Da),3132.3981000000003,2633.362800000001,17786.0,0.032966772280143754
+klebsiella,Net charge,1.0,6.0,36934.0,3.763815756981996e-38
+klebsiella,Helix-favouring residues (count),9.0,10.0,21871.5,0.28550802937517306
+klebsiella,Sheet-favouring residues (count),2.0,2.0,21673.0,0.35386772707821157
+klebsiella,Turn-favouring residues (count),3.0,3.0,19986.5,0.6799194194957594
+klebsiella,Cysteine pairs (count),0.0,0.0,21417.5,0.25333044862188714
+klebsiella,Number of cysteines,0.0,0.0,18887.5,0.11941141822276577
+ecoli,Peptide length (aa),28.0,20.0,14143.5,0.001845991465569572
+ecoli,Hydrophobic residues (count),10.0,10.0,17156.0,0.5893968935878025
+ecoli,Flexible residues (fraction),0.35714285714285715,0.435340022296544,23750.0,3.4743561853117016e-07
+ecoli,Isoelectric point (pI),7.921762275695801,10.832251930236817,31272.5,9.76455979647471e-31
+ecoli,Molecular weight (Da),3132.3981000000003,2369.88065,14680.0,0.007943761920987023
+ecoli,Net charge,1.0,6.0,32247.0,2.4352874428907275e-35
+ecoli,Helix-favouring residues (count),9.0,9.0,17777.0,0.993511371659124
+ecoli,Sheet-favouring residues (count),2.0,2.0,20544.5,0.01658139773975957
+ecoli,Turn-favouring residues (count),3.0,3.0,17568.0,0.8508327501758612
+ecoli,Cysteine pairs (count),0.0,0.0,18134.5,0.627913603720121
+ecoli,Number of cysteines,0.0,0.0,15375.0,0.010687262588119275
+pseudomonas,Peptide length (aa),28.0,18.0,11309.5,4.6194477180349134e-07
+pseudomonas,Hydrophobic residues (count),10.0,8.0,14278.0,0.014594211939746405
+pseudomonas,Flexible residues (fraction),0.35714285714285715,0.4666666666666667,24808.0,1.126406855979765e-11
+pseudomonas,Isoelectric point (pI),7.921762275695801,10.778420829772951,30040.5,5.412638218301262e-30
+pseudomonas,Molecular weight (Da),3132.3981000000003,2147.6478,12115.0,1.4667638311340128e-05
+pseudomonas,Net charge,1.0,6.0,31313.5,4.559782519214354e-36
+pseudomonas,Helix-favouring residues (count),9.0,8.0,15708.0,0.23503575202862137
+pseudomonas,Sheet-favouring residues (count),2.0,2.0,19530.5,0.02762804486762013
+pseudomonas,Turn-favouring residues (count),3.0,2.0,11502.5,8.977058045271685e-07
+pseudomonas,Cysteine pairs (count),0.0,0.0,17694.0,0.36966314226235464
+pseudomonas,Number of cysteines,0.0,0.0,15551.0,0.10539767661585185

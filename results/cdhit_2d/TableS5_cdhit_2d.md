@@ -1,0 +1,1 @@
+Glycine (G) residues were replaced with alanine (A) according to the implemented substitution rules, while candidates were permitted to retain at most one proline (P) residue. The effects of these modifications on peptide conformation, structural stability, and proteolytic resistance were not experimentally assessed.

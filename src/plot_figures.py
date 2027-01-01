@@ -1,118 +1,106 @@
-import os
-import numpy as np
-import matplotlib.pyplot as plt
+"""Per-model diagnostic figures written by pipeline.py: ROC, precision-recall,
+confusion matrix, permutation importance and Y-randomization, one set per
+pathogen and algorithm.
+"""
 
-from sklearn.metrics import (
-    roc_curve, auc,
-    precision_recall_curve,
-    confusion_matrix,
-    ConfusionMatrixDisplay
-)
+import numpy as np
+from sklearn.metrics import (ConfusionMatrixDisplay, average_precision_score,
+                             confusion_matrix, precision_recall_curve,
+                             roc_auc_score, roc_curve)
 
 from config import FIGURES_DIR
+from plot_style import ACTIVE, BI, INACTIVE, SPECIES, apply_style, plt, save
 
-def ensure_figure_dir():
-    os.makedirs(FIGURES_DIR, exist_ok=True)
+apply_style()
+
+SMALLEST_PT = 7.0
+
+
+def _title(pathogen, model_name):
+    return f"{SPECIES.get(pathogen, pathogen)}  {model_name}"
+
+
+def _save(fig, filename):
+    save(fig, filename, smallest_pt=SMALLEST_PT, figdir=FIGURES_DIR,
+         quiet=True)
 
 
 def plot_roc_curve(y_test, y_prob, pathogen, model_name):
-    ensure_figure_dir()
-
+    fig, ax = plt.subplots(figsize=(3.4, 3.4))
     fpr, tpr, _ = roc_curve(y_test, y_prob)
-    roc_auc = auc(fpr, tpr)
-
-    plt.figure(figsize=(5, 5))
-    plt.plot(fpr, tpr, label=f"AUC = {roc_auc:.3f}")
-    plt.plot([0, 1], [0, 1], linestyle="--")
-    plt.xlabel("False Positive Rate")
-    plt.ylabel("True Positive Rate")
-    plt.title(f"ROC Curve: {pathogen} - {model_name}")
-    plt.legend(loc="lower right")
-    plt.tight_layout()
-    plt.savefig(
-        os.path.join(FIGURES_DIR, f"{pathogen}_{model_name}_roc.png"),
-        dpi=300,
-        bbox_inches="tight"
-    )
-    plt.close()
+    ax.plot(fpr, tpr, color=ACTIVE,
+            label=f"AUROC = {roc_auc_score(y_test, y_prob):.3f}")
+    ax.plot([0, 1], [0, 1], ls="--", lw=0.8, color="0.5")
+    ax.set_xlabel("False positive rate", **BI)
+    ax.set_ylabel("True positive rate", **BI)
+    ax.set_title(f"ROC  {_title(pathogen, model_name)}", **BI)
+    ax.set_xlim(-0.02, 1.02)
+    ax.set_ylim(-0.02, 1.02)
+    ax.legend(loc="lower right", frameon=False)
+    _save(fig, f"{pathogen}_{model_name}_roc.png")
 
 
 def plot_pr_curve(y_test, y_prob, pathogen, model_name):
-    ensure_figure_dir()
-
+    fig, ax = plt.subplots(figsize=(3.4, 3.4))
     precision, recall, _ = precision_recall_curve(y_test, y_prob)
-    pr_auc = auc(recall, precision)
-
-    plt.figure(figsize=(5, 5))
-    plt.plot(recall, precision, label=f"AUC = {pr_auc:.3f}")
-    plt.xlabel("Recall")
-    plt.ylabel("Precision")
-    plt.title(f"PR Curve: {pathogen} - {model_name}")
-    plt.legend(loc="lower left")
-    plt.tight_layout()
-    plt.savefig(
-        os.path.join(FIGURES_DIR, f"{pathogen}_{model_name}_pr.png"),
-        dpi=300,
-        bbox_inches="tight"
-    )
-    plt.close()
+    ax.plot(recall, precision, color=ACTIVE,
+            label=f"AUPRC = {average_precision_score(y_test, y_prob):.3f}")
+    ax.axhline(np.mean(y_test), ls="--", lw=0.8, color="0.5",
+               label=f"prevalence = {np.mean(y_test):.3f}")
+    ax.set_xlabel("Recall", **BI)
+    ax.set_ylabel("Precision", **BI)
+    ax.set_title(f"Precision-recall  {_title(pathogen, model_name)}",
+                 **BI)
+    ax.set_xlim(-0.02, 1.02)
+    ax.set_ylim(-0.02, 1.02)
+    ax.legend(loc="lower left", frameon=False)
+    _save(fig, f"{pathogen}_{model_name}_pr.png")
 
 
 def plot_confusion_matrix_figure(y_test, y_pred, pathogen, model_name):
-    ensure_figure_dir()
-
-    cm = confusion_matrix(y_test, y_pred)
-    disp = ConfusionMatrixDisplay(confusion_matrix=cm)
-
-    fig, ax = plt.subplots(figsize=(5, 5))
-    disp.plot(ax=ax, colorbar=False)
-    plt.title(f"Confusion Matrix: {pathogen} - {model_name}")
-    plt.tight_layout()
-    plt.savefig(
-        os.path.join(FIGURES_DIR, f"{pathogen}_{model_name}_confusion_matrix.png"),
-        dpi=300,
-        bbox_inches="tight"
-    )
-    plt.close()
+    fig, ax = plt.subplots(figsize=(3.4, 3.4))
+    ConfusionMatrixDisplay(
+        confusion_matrix=confusion_matrix(y_test, y_pred),
+        display_labels=["Inactive", "Active"]).plot(ax=ax, colorbar=False,
+                                                    cmap="Blues")
+    ax.set_xlabel("Predicted label", **BI)
+    ax.set_ylabel("True label", **BI)
+    ax.set_title(f"Confusion matrix  {_title(pathogen, model_name)}",
+                 **BI)
+    _save(fig, f"{pathogen}_{model_name}_confusion_matrix.png")
 
 
 def plot_permutation_importance(perm_df, pathogen, top_n=15):
-    ensure_figure_dir()
-
     plot_df = perm_df.head(top_n).iloc[::-1]
-
-    plt.figure(figsize=(6, 5))
-    plt.barh(plot_df["feature"], plot_df["importance_mean"], xerr=plot_df["importance_std"])
-    plt.xlabel("Permutation Importance (mean AP decrease)")
-    plt.ylabel("Feature")
-    plt.title(f"Permutation Importance: {pathogen} RF")
-    plt.tight_layout()
-    plt.savefig(
-        os.path.join(FIGURES_DIR, f"{pathogen}_rf_permutation_importance.png"),
-        dpi=300,
-        bbox_inches="tight"
-    )
-    plt.close()
+    fig, ax = plt.subplots(figsize=(4.2, 3.6))
+    ax.barh(plot_df["feature"], plot_df["importance_mean"],
+            xerr=plot_df["importance_std"], color=ACTIVE,
+            error_kw=dict(lw=0.7, ecolor="0.3"))
+    ax.set_xlabel("Permutation importance (mean AP decrease)", **BI)
+    ax.set_ylabel("Feature", **BI)
+    ax.set_title(f"Permutation importance  "
+                 f"{SPECIES.get(pathogen, pathogen)}  RF", **BI)
+    ax.grid(axis="x", lw=0.4, color="0.9")
+    ax.set_axisbelow(True)
+    _save(fig, f"{pathogen}_rf_permutation_importance.png")
 
 
 def plot_y_randomization(yrand_df, pathogen, model_name):
-    ensure_figure_dir()
-
-    subset = yrand_df[(yrand_df["pathogen"] == pathogen) & (yrand_df["model"] == model_name)].copy()
+    subset = yrand_df[(yrand_df["pathogen"] == pathogen)
+                      & (yrand_df["model"] == model_name)]
     if subset.empty:
         return
-
-    plt.figure(figsize=(5, 5))
-    plt.plot(subset["run"], subset["pr_auc"], marker="o", label="PR-AUC")
-    plt.plot(subset["run"], subset["roc_auc"], marker="s", label="ROC-AUC")
-    plt.xlabel("Randomization Run")
-    plt.ylabel("Score")
-    plt.title(f"Y-randomization: {pathogen} - {model_name}")
-    plt.legend()
-    plt.tight_layout()
-    plt.savefig(
-        os.path.join(FIGURES_DIR, f"{pathogen}_{model_name}_y_randomization.png"),
-        dpi=300,
-        bbox_inches="tight"
-    )
-    plt.close()
+    fig, ax = plt.subplots(figsize=(3.4, 3.4))
+    ax.plot(subset["run"], subset["pr_auc"], marker="o", markersize=3,
+            color=ACTIVE, label="AUPRC")
+    ax.plot(subset["run"], subset["roc_auc"], marker="s", markersize=3,
+            color=INACTIVE, label="AUROC")
+    ax.set_xlabel("Randomization run", **BI)
+    ax.set_ylabel("Score", **BI)
+    ax.set_ylim(0, 1.02)
+    ax.set_title(f"Y-randomization  {_title(pathogen, model_name)}",
+                 **BI)
+    ax.legend(frameon=False)
+    ax.grid(axis="y", lw=0.4, color="0.9")
+    ax.set_axisbelow(True)
+    _save(fig, f"{pathogen}_{model_name}_y_randomization.png")

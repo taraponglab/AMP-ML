@@ -1,6 +1,7 @@
 import numpy as np
 from sklearn.base import clone
-from sklearn.metrics import average_precision_score, roc_auc_score, f1_score
+from sklearn.metrics import (average_precision_score, f1_score,
+                             matthews_corrcoef, roc_auc_score)
 
 def y_randomization_test(model, X_train, y_train, X_test, y_test, n_runs=10, random_state=42):
     rng = np.random.default_rng(random_state)
@@ -20,12 +21,14 @@ def y_randomization_test(model, X_train, y_train, X_test, y_test, n_runs=10, ran
         pr_auc = average_precision_score(y_test, y_prob)
         roc_auc = roc_auc_score(y_test, y_prob)
         f1 = f1_score(y_test, y_pred, zero_division=0)
+        mcc = matthews_corrcoef(y_test, y_pred)
 
         results.append({
             "run": i + 1,
             "pr_auc": pr_auc,
             "roc_auc": roc_auc,
-            "f1": f1
+            "f1": f1,
+            "mcc": mcc
         })
 
     return results
