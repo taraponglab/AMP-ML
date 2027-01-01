@@ -77,8 +77,7 @@ def main():
         print('\n'+name+'\n'+view.to_string(index=False))
     manifest['code_sha256'] = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in
                               [Path(__file__), Path(__file__).with_name('features.py'),
-                               Path(__file__).with_name('design_rules_sst01.py'),
-                               Path(__file__).with_name('design_peptides.py')]}
+                               Path(__file__).with_name('design_rules_sst01.py')]}
     (output / 'manifest.json').write_text(json.dumps(manifest, indent=2))
     print(json.dumps(manifest['searches'], indent=2))
 

@@ -278,11 +278,6 @@
       "sha256": "c99f2132c9dfc37f182d62b46bc04c93c0e3d7d54ef3695817c6f230cb14bcfe"
     },
     {
-      "path": "src/design_peptides.py",
-      "bytes": 3968,
-      "sha256": "2c7089d5163b174cd24334fcd6552f93d551fcc8a0f89a4acdf279a151c9c2a4"
-    },
-    {
       "path": "src/design_rules_sst01.py",
       "bytes": 2989,
       "sha256": "261380b114eb58477f68e6084cddf2510510d23d8ccf8b43dccd37d1b41cc449"
@@ -359,8 +354,8 @@
     },
     {
       "path": "src/top5_design_comparison.py",
-      "bytes": 5533,
-      "sha256": "3d07d0f465e986f17dd6a9a346359e38780ebd9450bc822e1c660422626ab251"
+      "bytes": 5454,
+      "sha256": "57584ff0885af1995f28827e173705be81456bec02c8c61929a9b16ea94b85f8"
     },
     {
       "path": "src/train_models.py",
